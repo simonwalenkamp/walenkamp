@@ -5,6 +5,27 @@ import Arrow from "./Arrow.vue"
 
 <template>
   <div class="grid grid-cols-6">
+    <div class="lg:col-span-2"></div>
+    <Card class="lg:col-span-4 col-span-6">
+      <template v-slot:title>
+        the LEGO Group
+      </template>
+      <template v-slot:date>
+      </template>
+      <template v-slot:description>
+        Currently working as a backend Engineer.
+      </template>
+      <template v-slot:stack>
+        Scala, Cats Effect, PostgreSQL, K8s, AWS, Terraform
+      </template>
+    </Card>
+
+    <div class="lg:col-span-2"></div>
+
+    <div class="lg:col-span-3 flex justify-center items-center">
+      <Arrow class="fill-yellow-500" />
+    </div>
+    <div class="col-span-3"></div>
     <Card class="lg:col-span-4 col-span-6">
       <template v-slot:title>
         Relewise
@@ -17,7 +38,7 @@ import Arrow from "./Arrow.vue"
         in a back office tool.
       </template>
       <template v-slot:stack>
-        C# .NET, Vue.js, MySQL, JavaScript/TypeScript (SDK), Java (SDK)
+        C# .NET, Vue.js, MySQL, JavaScript/TypeScript, JavaScript
       </template>
     </Card>
 
