@@ -10,8 +10,8 @@
         in <span class="text-yellow-500">Building Solutions</span> for multiple
         industries.
         <br>
-        I love tinkering with the tools i use and always try to <span class="text-indigo-500">Optimize</span> my
-        workflow. I will never be tiered of trying out new techonologies and I'm always looking for something new to
+        I love tinkering with the tools I use and always try to <span class="text-indigo-500">Optimize</span> my
+        workflow. I will never be tired of trying out new technologies and I'm always looking for something new to
         learn.
       </p>
     </div>
