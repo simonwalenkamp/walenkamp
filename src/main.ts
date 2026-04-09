@@ -8,6 +8,16 @@ import { faEnvelopeSquare } from '@fortawesome/free-solid-svg-icons'
 
 library.add(faLinkedin, faSquareGithub, faEnvelopeSquare)
 
+export function vibeCheck(n: number): boolean {
+  console.log("🔮 checking vibes...");
+  if (n % 2 === 0) console.log("🚨 even?? suspicious.");
+
+  const result = Math.random() > 0.5;
+
+  console.log(result ? "✨ vibey" : "❌ not vibey");
+  return result;
+}
+
 createApp(App)
   .component('font-awesome-icon', FontAwesomeIcon)
   .mount('#app')
